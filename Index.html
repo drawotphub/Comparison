@@ -3,7 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FastFitHub vs HealthifyMe — Quality > Quantity</title>
+  <meta name="robots" content="index,follow" />
+  <meta name="description" content="FastFitHub vs HealthifyMe — a founder-led, outcome-first comparison. Premium coaching vs mass-market scale." />
+  <title>FastFitHub vs HealthifyMe — Quality &gt; Quantity</title>
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -17,7 +19,7 @@
     html,body{height:100%}
     body{
       margin:0;
-      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
       background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
       color: #f6fbff;
       -webkit-font-smoothing:antialiased;
@@ -25,6 +27,7 @@
       padding:36px 18px;
       display:flex;
       justify-content:center;
+      min-height:100vh;
     }
 
     .container{width:100%;max-width:var(--max-width);}
@@ -62,7 +65,7 @@
     .badge-win{display:inline-block;padding:6px 12px;border-radius:10px;background:linear-gradient(90deg,var(--accent-2),#6ef0ff);color:#052233;font-weight:800}
 
     /* Hero right panel */
-    .side{background:linear-gradient(180deg, rgba(54,200,255,0.05), rgba(255,51,68,0.02));padding:22px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);backdrop-filter: blur(8px)}
+    .side{background:linear-gradient(180deg, rgba(54,200,255,0.03), rgba(255,51,68,0.01));padding:22px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);backdrop-filter: blur(6px)}
     .cta{display:inline-block;padding:12px 18px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#ff6b66);color:white;font-weight:800;text-decoration:none;margin-top:12px}
 
     /* Comparison grid */
@@ -95,6 +98,9 @@
     .callout{margin-top:26px;padding:18px;border-radius:12px;background:linear-gradient(90deg, rgba(3,10,20,0.65), rgba(0,0,0,0.35));border:1px solid rgba(255,255,255,0.02)}
     .callout p{margin:0;color:#cfe8ff}
 
+    /* footer */
+    footer{margin-top:22px;color:var(--muted);font-size:13px;text-align:center}
+
     /* responsive */
     @media (max-width:1024px){
       .hero{grid-template-columns:1fr}
@@ -108,11 +114,11 @@
   <div class="container">
 
     <!-- HERO -->
-    <div class="hero">
-      <div class="card">
+    <header class="hero" role="banner">
+      <div class="card" aria-labelledby="main-heading">
         <span class="kicker">SAVAGE TAKE</span>
-        <h1>Why <span class="savage">FastFitHub</span> Obliterates <span class="against">HealthifyMe</span></h1>
-        <p class="lead">HealthifyMe is engineered for scale. FastFitHub is engineered for outcomes. One tracks millions — the other crafts legends. This is quality > quantity, no apologies.</p>
+        <h1 id="main-heading">Why <span class="savage">FastFitHub</span> Obliterates <span class="against">HealthifyMe</span></h1>
+        <p class="lead">HealthifyMe is engineered for scale. FastFitHub is engineered for outcomes. One tracks millions — the other crafts legends. This is quality &gt; quantity, no apologies.</p>
 
         <div class="stats" aria-hidden="true">
           <div class="stat"><strong>Founder-Led</strong><small>Single-threaded accountability</small></div>
@@ -120,7 +126,7 @@
           <div class="stat"><strong>Outcome-Focused</strong><small>Weekly transformation cadence</small></div>
         </div>
 
-        <div class="vs-strip" role="note">
+        <div class="vs-strip" role="note" aria-hidden="false">
           <div>HealthifyMe</div>
           <div style="font-weight:900;color:var(--muted)">vs</div>
           <div class="badge-win">WINNER: FASTFITHUB</div>
@@ -134,25 +140,25 @@
         </div>
       </div>
 
-      <div class="side">
-        <h3>Quick brutal summary</h3>
+      <aside class="side" role="complementary" aria-labelledby="summary-heading">
+        <h3 id="summary-heading">Quick brutal summary</h3>
         <p class="lead">HealthifyMe: breadth, automation, food DB, millions of users. FastFitHub: depth, velocity, founder accountability and real results. Pick your battlefield.</p>
         <a class="cta" href="#apply">Apply to Join Winners</a>
         <div class="sources" style="margin-top:12px">
           <strong>Snapshot (reported):</strong>
-          <div>HealthifyMe userbase & business metrics are publicly reported — use those numbers to show scale; FastFitHub is boutique, premium & founder-run.</div>
+          <div>HealthifyMe userbase &amp; business metrics are publicly reported — use those numbers to show scale; FastFitHub is boutique, premium &amp; founder-run.</div>
         </div>
-      </div>
-    </div>
+      </aside>
+    </header>
 
     <!-- COMPARISON PANELS -->
-    <div class="compare">
+    <main class="compare" role="main" aria-label="Comparison panels">
       <!-- PANEL 1 -->
-      <div class="panel">
+      <section class="panel" aria-labelledby="panel1">
         <div class="card">
-          <h3>1) Strategy — Breadth vs Depth</h3>
+          <h3 id="panel1">1) Strategy — Breadth vs Depth</h3>
           <div class="feature">
-            <div class="icon">H</div>
+            <div class="icon" aria-hidden="true">H</div>
             <div class="ftext">
               <strong>HealthifyMe</strong>
               <p>Marketplace + AI for millions. Great tooling, broad partner ecosystem, lower per-user attention.</p>
@@ -160,7 +166,7 @@
           </div>
 
           <div class="feature">
-            <div class="icon">F</div>
+            <div class="icon" aria-hidden="true">F</div>
             <div class="ftext">
               <strong>FastFitHub</strong>
               <p>Founder-led boutique offering focused on HNIs, celebrities, entrepreneurs — every client gets white-glove execution.</p>
@@ -169,7 +175,7 @@
 
           <h3 style="margin-top:14px">2) Coaching — Algorithm vs Authority</h3>
           <div class="feature">
-            <div class="icon">AI</div>
+            <div class="icon" aria-hidden="true">AI</div>
             <div class="ftext">
               <strong>HealthifyMe</strong>
               <p>AI-driven suggestions + many coaches; variability in coach quality and accountability at scale.</p>
@@ -177,21 +183,21 @@
           </div>
 
           <div class="feature">
-            <div class="icon">✦</div>
+            <div class="icon" aria-hidden="true">✦</div>
             <div class="ftext">
               <strong>FastFitHub</strong>
               <p>Single playbook, elite trainer oversight, rapid course-correction and real human accountability that moves the needle.</p>
             </div>
           </div>
         </div>
-      </div>
+      </section>
 
       <!-- PANEL 2 -->
-      <div class="panel">
+      <section class="panel" aria-labelledby="panel2">
         <div class="card">
-          <h3>3) Client Quality — Casual vs Committed</h3>
+          <h3 id="panel2">3) Client Quality — Casual vs Committed</h3>
           <div class="feature">
-            <div class="icon">★</div>
+            <div class="icon" aria-hidden="true">★</div>
             <div class="ftext">
               <strong>HealthifyMe</strong>
               <p>Wide funnel and price-sensitive users; churn is expected in a subscription-first model.</p>
@@ -199,7 +205,7 @@
           </div>
 
           <div class="feature">
-            <div class="icon">🏆</div>
+            <div class="icon" aria-hidden="true">🏆</div>
             <div class="ftext">
               <strong>FastFitHub</strong>
               <p>High-ticket clients who invest upfront — higher lifetime value, faster results, higher retention when coached properly.</p>
@@ -208,7 +214,7 @@
 
           <h3 style="margin-top:14px">4) Product — Features vs Outcomes</h3>
           <div class="feature">
-            <div class="icon">📱</div>
+            <div class="icon" aria-hidden="true">📱</div>
             <div class="ftext">
               <strong>HealthifyMe</strong>
               <p>Robust app: large food DB, meal logging, Snap photo logging, integrations — ideal for self-serve users.</p>
@@ -216,7 +222,7 @@
           </div>
 
           <div class="feature">
-            <div class="icon">🎯</div>
+            <div class="icon" aria-hidden="true">🎯</div>
             <div class="ftext">
               <strong>FastFitHub</strong>
               <p>Proprietary tools and founder touchpoints: hydration calculator, AI roadmap for elite monitoring, and weekly transformation sprints.</p>
@@ -225,7 +231,7 @@
 
           <h3 style="margin-top:14px">5) Price — Affordable vs Premium</h3>
           <div class="feature">
-            <div class="icon">₹</div>
+            <div class="icon" aria-hidden="true">₹</div>
             <div class="ftext">
               <strong>HealthifyMe</strong>
               <p>Subscription tiers, frequent discounts — built for scale and affordability.</p>
@@ -233,15 +239,15 @@
           </div>
 
           <div class="feature">
-            <div class="icon">💎</div>
+            <div class="icon" aria-hidden="true">💎</div>
             <div class="ftext">
               <strong>FastFitHub</strong>
               <p>Upfront premium pricing — intentionally filters for commitment and preserves service quality.</p>
             </div>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
 
     <!-- CALL OUT -->
     <div class="callout" id="apply">
@@ -252,13 +258,29 @@
     <div class="sources" aria-label="sources">
       <p><strong>Notes / Suggested sources (for live page citations):</strong></p>
       <ul>
-        <li>HealthifyMe corporate & press releases — user base & product features (public filings / press pages).</li>
-        <li>News coverage on HealthifyMe FY23 revenue & losses (business press).</li>
+        <li>HealthifyMe corporate &amp; press releases — user base &amp; product features (public filings / press pages).</li>
+        <li>News coverage on HealthifyMe FY23 revenue &amp; losses (business press).</li>
         <li>FastFitHub internal positioning and product roadmap (proprietary).</li>
       </ul>
       <p style="opacity:0.9;margin-top:6px"><em>Before publishing, replace these lines with direct links to the cited articles/reports you want to show.</em></p>
     </div>
 
+    <footer>
+      © <span id="year"></span> FastFitHub — Founder-led elite coaching
+    </footer>
+
   </div>
+
+  <script>
+    // small runtime niceties
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Smooth anchor scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const t = document.querySelector(a.getAttribute('href'));
+        if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+      });
+    });
+  </script>
 </body>
 </html>
